@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelia Estates</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var base = path.split('/').slice(0, 2).join('/');
+        window.location.replace(base ? base + '/' : '/');
+      })();
+    </script>
+  </head>
+  <body style="font-family: sans-serif; padding: 2rem; text-align: center; color: #0B192C;">
+    <h1>Aurelia Estates</h1>
+    <p>Redirecting to the homepage...</p>
+    <p><a href="./">Open Aurelia Estates</a></p>
+  </body>
+</html>
